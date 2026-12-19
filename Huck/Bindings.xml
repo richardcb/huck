@@ -1,0 +1,17 @@
+<Bindings>
+	<Binding name="TOGGLEHUCKDASHBOARD" category="Huck">
+		if Huck_ToggleDashboard then
+			Huck_ToggleDashboard();
+		end
+	</Binding>
+	<Binding name="TOGGLEHUCKLIVEPANEL" category="Huck">
+		if Huck_ToggleLivePanel then
+			Huck_ToggleLivePanel();
+		end
+	</Binding>
+	<Binding name="HUCKCAPTURESCREENSHOT" category="Huck">
+		if Huck_CaptureLiveScreenshot then
+			Huck_CaptureLiveScreenshot();
+		end
+	</Binding>
+</Bindings>

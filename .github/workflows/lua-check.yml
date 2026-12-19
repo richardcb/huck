@@ -1,0 +1,81 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lua:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lua 5.1
+        run: |
+          for attempt in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y lua5.1 && exit 0
+            sleep $((attempt * 8))
+          done
+          exit 1
+
+      - name: Syntax check
+        run: |
+          DIRS="Huck tests"
+          [ -d ForeverProbe ] && DIRS="ForeverProbe $DIRS"
+          find $DIRS -name '*.lua' ! -path 'tests/fixtures/*' -exec luac5.1 -p {} +
+
+      - name: Lua 5.1 main-chunk local ceiling
+        run: python3 tests/check_lua_locals.py
+
+      - name: Install luacheck
+        run: |
+          for attempt in 1 2 3; do
+            sudo apt-get install -y lua5.1-dev luarocks && break
+            if [ "$attempt" -eq 3 ]; then
+              exit 1
+            fi
+            sleep $((attempt * 8))
+          done
+          sudo luarocks install luacheck
+
+      - name: Luacheck
+        run: |
+          TARGETS="Huck tests/dump_ui_scene.lua"
+          [ -d ForeverProbe ] && TARGETS="ForeverProbe $TARGETS"
+          luacheck $TARGETS
+
+      - name: Tests
+        run: lua5.1 tests/run.lua
+
+      - name: Headless UI scene dump (all 4 modes)
+        run: python3 -m unittest tests.test_render_ui.TestDumpUiScene -v
+
+  companion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python lint and type tools
+        run: python -m pip install --upgrade ruff mypy
+
+      - name: Ruff
+        run: ruff check companion tests
+
+      - name: Mypy
+        run: mypy companion tests
+
+      - name: Install Lua 5.1
+        run: |
+          for attempt in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y lua5.1 && exit 0
+            sleep $((attempt * 8))
+          done
+          exit 1
+
+      - name: Companion tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v

@@ -1,0 +1,2 @@
+SCHEMA_VERSION = 1
+ADDON_NAME = "Huck"

@@ -1,0 +1,50 @@
+HuckDB = {
+["schemaVersion"] = 1,
+["latest"] = nil,
+["history"] = {
+},
+["telemetry"] = {
+["schemaVersion"] = 1,
+["records"] = {
+{
+["character"] = {
+["kind"] = "fallback",
+["token"] = "Everlook|Richard|pvp",
+},
+["generation"] = 1,
+["sequence"] = 1,
+["sessionId"] = "sess-1",
+["role"] = "checkpoint",
+["observedAt"] = "2026-11-15T12:00:00Z",
+["sessionSeconds"] = 3600,
+["netCashCopper"] = 100,
+["xpGained"] = 50,
+["xpSequenceComplete"] = true,
+["valid"] = true,
+["cached"] = false,
+["gap"] = false,
+["cashBaselineValid"] = true,
+["coverageSufficient"] = true,
+["xpMeaningful"] = true,
+["moneyCopper"] = 12345,
+["level"] = 22,
+["xp"] = 100,
+["xpMax"] = 20000,
+["zone"] = "Stormwind City",
+["close"] = "open",
+},
+{
+["character"] = {
+["kind"] = "id",
+["token"] = "Player-1122-ABCD",
+},
+["generation"] = 2,
+["sequence"] = 4,
+["sessionId"] = "sess-2",
+["role"] = "sample",
+["observedAt"] = "2026-11-15T12:00:00Z",
+["xpSequenceComplete"] = false,
+},
+},
+},
+}

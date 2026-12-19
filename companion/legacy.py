@@ -1,0 +1,6 @@
+LEGACY_ADDON_NAME = "ForeverCompanion"
+LEGACY_GLOBAL_NAME = "ForeverCompanionDB"
+LEGACY_SAVED_VARIABLES_NAME = "ForeverCompanion.lua"
+LEGACY_OUTPUT_DIR_NAME = "ForeverCompanion"
+LEGACY_SHORTCUT_NAME = "Forever Companion.lnk"
+LEGACY_SHORTCUT_VBS = "ForeverCompanionShortcut.vbs"

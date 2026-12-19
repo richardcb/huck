@@ -1,0 +1,24 @@
+package-as: Huck
+
+move-folders:
+  Huck/Huck: Huck
+
+ignore:
+  - .agents
+  - .cursor
+  - .github
+  - .gitignore
+  - .luacheckrc
+  - AGENTS.md
+  - DESIGN.md
+  - ForeverProbe
+  - PRODUCT.md
+  - README.md
+  - coach
+  - companion
+  - companion.bat
+  - docs
+  - install.bat
+  - pyproject.toml
+  - tests
+  - uninstall.bat

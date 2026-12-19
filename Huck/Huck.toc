@@ -1,0 +1,47 @@
+## Interface: 16001
+## Title: Huck
+## Notes: Read-only heads-up dashboard and economy coach for WoW Forever. Tracks wealth, ledger, professions, and Advice locally in HuckDB.
+## Author: richardcb
+## Version: 1.1.1
+## IconTexture: Interface\AddOns\Huck\Media\Shared\HuckLogo
+## Category-enUS: Economy
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/richardcb/huck
+## SavedVariables: HuckDB
+## OptionalDeps: Auctionator, ItemTree, Journalator, Journalator_Statistics
+## AllowLoadGameType: forever
+## ExcludeLoadGameType: standard, classic
+
+Identity.lua
+Capture.lua
+DisenchantTable.lua
+Telemetry.lua
+LedgerCapture.lua
+ItemMetadata.lua
+ItemTreeBridge.lua
+JournalatorBridge.lua
+Theme.lua
+Themes/TextureFit.lua
+Themes/BiomeChrome.lua
+Themes/Bronze.lua
+Themes/Elwynn.lua
+Themes/Northrend.lua
+Themes/Stranglethorn.lua
+Themes/UnGoro.lua
+Themes/Blackrock.lua
+Themes/Ashenvale.lua
+Themes/ThemeMotion.lua
+SettingsDrawer.lua
+Chart.lua
+Overview.lua
+Items.lua
+Character.lua
+Ledger.lua
+Advice.lua
+Tooltip.lua
+Dashboard.lua
+SampleData.lua
+Shots.lua
+LivePanel.lua
+SelfCheck.lua
+Huck.lua

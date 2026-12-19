@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Huck: Your heads-up dashboard and AI coach for World of Warcraft: Forever">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f0e2"/>
+      <stop offset="55%" stop-color="#efe3cd"/>
+      <stop offset="100%" stop-color="#e7d7bb"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5a14"/>
+      <stop offset="55%" stop-color="#69410d"/>
+      <stop offset="100%" stop-color="#4b2d08"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b58947"/>
+      <stop offset="50%" stop-color="#8b5a14"/>
+      <stop offset="100%" stop-color="#b58947"/>
+    </linearGradient>
+    <radialGradient id="forge-bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#2C2116"/>
+      <stop offset="55%" stop-color="#1B140E"/>
+      <stop offset="100%" stop-color="#0D0A07"/>
+    </radialGradient>
+    <linearGradient id="badge-rim" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAE29C"/>
+      <stop offset="50%" stop-color="#C79B46"/>
+      <stop offset="100%" stop-color="#5E4627"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="876" height="176" rx="14" fill="url(#bg)" stroke="url(#rim)" stroke-width="2.5"/>
+  <rect x="10" y="10" width="860" height="160" rx="10" fill="none" stroke="#b58947" stroke-opacity="0.45" stroke-width="1"/>
+  <g transform="translate(44, 42) scale(0.96)">
+    <rect x="2" y="2" width="96" height="96" rx="18" fill="url(#forge-bg)" stroke="url(#badge-rim)" stroke-width="2.5"/>
+    <rect x="7" y="7" width="86" height="86" rx="13" fill="none" stroke="#5E4627" stroke-width="1" opacity="0.8"/>
+    <path d="M12 20L20 12" stroke="#C79B46" stroke-width="1.2" opacity="0.55"/>
+    <path d="M88 80L80 88" stroke="#C79B46" stroke-width="1.2" opacity="0.55"/>
+    <g transform="translate(16,16) scale(0.68)">
+      <path d="M14 21L21 14H23.5V86H14V21Z" fill="#FAE29C"/>
+      <path d="M23.5 14H33V42L23.5 50V14Z" fill="#E2B554"/>
+      <path d="M23.5 50L33 58V86H23.5V50Z" fill="#B4802D"/>
+      <path d="M23.5 50L33 42H52L46 50H23.5Z" fill="#FFF3CC"/>
+      <path d="M23.5 50H46L40 58H33L23.5 50Z" fill="#784F14"/>
+      <path d="M67 14H76.5V50L67 42V14Z" fill="#FAE29C"/>
+      <path d="M76.5 14H86V79L79 86H76.5V14Z" fill="#B4802D"/>
+      <path d="M67 58L76.5 50V86H67V58Z" fill="#E2B554"/>
+      <path d="M60 42H67L76.5 50H54L60 42Z" fill="#FFF3CC"/>
+      <path d="M54 50H76.5L67 58H48L54 50Z" fill="#784F14"/>
+    </g>
+  </g>
+  <text x="164" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="6" fill="url(#gold)">HUCK</text>
+  <text x="166" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#3a2815" letter-spacing="0.4">Read-only heads-up dashboard &amp; local MCP coach for World of Warcraft: Forever</text>
+  <text x="166" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#6f5331" letter-spacing="0.6">HONEST DATA  ·  EFFORT-ADJUSTED ADVICE  ·  7 BIOME THEMES  ·  BRING YOUR OWN AI AGENT</text>
+</svg>

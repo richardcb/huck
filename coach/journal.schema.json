@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/richardcb/huck/coach/journal.schema.json",
+  "title": "Huck coach journal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "characterKey", "updatedAt", "truncated", "entries"],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "characterKey": {
+      "type": "string",
+      "pattern": "^(id|fallback):[A-Za-z0-9](?:[A-Za-z0-9-]{0,62}[A-Za-z0-9])?$"
+    },
+    "updatedAt": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "entries": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "recordedAt", "summary", "adviceGiven"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+          },
+          "recordedAt": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+            "format": "date-time"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "pattern": ".*\\S.*"
+          },
+          "adviceGiven": {
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160,
+              "pattern": ".*\\S.*"
+            }
+          },
+          "sessionId": {
+            "anyOf": [
+              { "type": "null" },
+              { "type": "string", "minLength": 1, "maxLength": 64, "pattern": ".*\\S.*" }
+            ]
+          },
+          "basedOnRevision": {
+            "anyOf": [
+              { "type": "null" },
+              { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+            ]
+          },
+          "followUp": {
+            "anyOf": [
+              { "type": "null" },
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "pattern": ".*\\S.*"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

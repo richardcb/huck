@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="Huck logo">
+  <defs>
+    <radialGradient id="forge-bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#2C2116"/>
+      <stop offset="55%" stop-color="#1B140E"/>
+      <stop offset="100%" stop-color="#0D0A07"/>
+    </radialGradient>
+    <linearGradient id="brass-rim" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAE29C"/>
+      <stop offset="50%" stop-color="#C79B46"/>
+      <stop offset="100%" stop-color="#5E4627"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="96" height="96" rx="18" fill="url(#forge-bg)" stroke="url(#brass-rim)" stroke-width="2.5"/>
+  <rect x="7" y="7" width="86" height="86" rx="13" fill="none" stroke="#5E4627" stroke-width="1" opacity="0.8"/>
+  <path d="M12 20L20 12" stroke="#C79B46" stroke-width="1.2" opacity="0.55"/>
+  <path d="M88 80L80 88" stroke="#C79B46" stroke-width="1.2" opacity="0.55"/>
+  <g transform="translate(16,16) scale(0.68)">
+    <path d="M14 21L21 14H23.5V86H14V21Z" fill="#FAE29C"/>
+    <path d="M23.5 14H33V42L23.5 50V14Z" fill="#E2B554"/>
+    <path d="M23.5 50L33 58V86H23.5V50Z" fill="#B4802D"/>
+    <path d="M23.5 50L33 42H52L46 50H23.5Z" fill="#FFF3CC"/>
+    <path d="M23.5 50H46L40 58H33L23.5 50Z" fill="#784F14"/>
+    <path d="M67 14H76.5V50L67 42V14Z" fill="#FAE29C"/>
+    <path d="M76.5 14H86V79L79 86H76.5V14Z" fill="#B4802D"/>
+    <path d="M67 58L76.5 50V86H67V58Z" fill="#E2B554"/>
+    <path d="M60 42H67L76.5 50H54L60 42Z" fill="#FFF3CC"/>
+    <path d="M54 50H76.5L67 58H48L54 50Z" fill="#784F14"/>
+  </g>
+</svg>

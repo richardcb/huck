@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/richardcb/huck/coach/brief.schema.json",
+  "title": "Huck coach brief",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "revision",
+    "lifeStage",
+    "goals",
+    "changes",
+    "signals",
+    "caveats"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "capturedAt": {
+      "type": ["string", "null"]
+    },
+    "session": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["sessionId", "generation", "sequence"],
+      "properties": {
+        "sessionId": { "type": "string", "minLength": 1 },
+        "generation": { "type": "integer", "minimum": 0 },
+        "sequence": { "type": "integer", "minimum": 0 },
+        "observedAt": { "type": ["string", "null"] }
+      }
+    },
+    "lifeStage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source"],
+      "properties": {
+        "id": { "enum": ["levelling", "economy", "unknown"] },
+        "source": { "enum": ["automatic", "override", "unknown"] }
+      }
+    },
+    "goals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["available", "items"],
+      "properties": {
+        "available": { "type": "boolean" },
+        "items": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+              "progress": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "changes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["available"],
+      "properties": {
+        "available": { "type": "boolean" },
+        "baselineObservedAt": { "type": ["string", "null"] },
+        "observationAt": { "type": ["string", "null"] },
+        "summary": { "type": "string", "maxLength": 400 }
+      }
+    },
+    "signals": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "text", "source"],
+        "properties": {
+          "kind": {
+            "enum": ["caveat", "progression", "goal", "session", "advice"]
+          },
+          "text": { "type": "string", "minLength": 1, "maxLength": 280 },
+          "source": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "observedAt": { "type": ["string", "null"] },
+          "confidence": {
+            "enum": ["verified", "likely", "unknown"]
+          }
+        }
+      }
+    },
+    "caveats": {
+      "type": "array",
+      "maxItems": 12,
+      "items": { "type": "string", "minLength": 1, "maxLength": 280 }
+    }
+  }
+}

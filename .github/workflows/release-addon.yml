@@ -1,0 +1,80 @@
+name: Release Add-on
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release-addon:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Lua 5.1 and luacheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1 luarocks
+          sudo luarocks install luacheck
+
+      - name: Verify Huck add-on
+        run: |
+          lua5.1 tests/run.lua
+          python3 tests/check_lua_locals.py
+          luacheck Huck
+          diff -u Huck/Huck.toc Huck/Huck_Forever.toc
+
+      - name: Build Huck add-on zip and SHA256SUMS
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION="${TAG#v}"
+          python3 scripts/export_public.py --archives-only --addon-only --version "$VERSION" --out-dir dist
+          ls -lh dist/
+          cat dist/SHA256SUMS
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION="${TAG#v}"
+          gh release create "$TAG" \
+            "dist/Huck-${VERSION}.zip" \
+            "dist/SHA256SUMS" \
+            --title "Huck ${VERSION}" \
+            --latest \
+            --notes "### Install or update
+
+          - **CurseForge app:** search for **Huck** and install/update for **World of Warcraft: Forever**.
+          - **Manual install:** download \`Huck-${VERSION}.zip\` below (not *Source code*), unzip into \`_forever_/Interface/AddOns/\` so \`Huck/Huck.toc\` sits directly inside \`AddOns/\`, and restart WoW completely.
+          - **Optional AI coach companion:** install with \`uv tool install git+https://github.com/richardcb/huck.git && huck-setup\` or grab a companion zip from [Releases](https://github.com/richardcb/huck/releases)."
+
+      - name: Check CurseForge configuration
+        id: cf_check
+        env:
+          CF_API_KEY: ${{ secrets.CURSEFORGE_API_TOKEN }}
+          CF_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+        run: |
+          if [ -n "$CF_API_KEY" ] && [ -n "$CF_PROJECT_ID" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish to CurseForge (when configured)
+        if: steps.cf_check.outputs.enabled == 'true'
+        uses: BigWigsMods/packager@v2
+        env:
+          CF_API_KEY: ${{ secrets.CURSEFORGE_API_TOKEN }}
+        with:
+          args: -p ${{ vars.CURSEFORGE_PROJECT_ID }}

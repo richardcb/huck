@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "huck-companion"
+version = "1.1.1"
+description = "Local watcher, optional GitHub publisher, and MCP coach server for Huck (WoW Forever)."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.11"
+authors = [{ name = "richardcb" }]
+
+[project.urls]
+Homepage = "https://github.com/richardcb/huck"
+Repository = "https://github.com/richardcb/huck"
+
+[project.scripts]
+huck-watch = "companion.__main__:main"
+huck-mcp = "companion.mcp:main"
+huck-setup = "companion.setup:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["companion"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"coach" = "companion/_coach"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+explicit_package_bases = true
+ignore_missing_imports = true
+warn_unused_ignores = true

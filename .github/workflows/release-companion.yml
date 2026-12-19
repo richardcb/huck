@@ -1,0 +1,64 @@
+name: Release Companion
+
+on:
+  push:
+    tags:
+      - "companion-v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release-companion:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install Lua 5.1 (for test_lua_locals.py)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1
+
+      - name: Verify companion
+        run: |
+          uvx ruff check companion tests scripts
+          uvx mypy companion tests scripts
+          python3 -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Build companion wheel, zip, and SHA256SUMS
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION="${TAG#companion-v}"
+          mkdir -p dist
+          uv build --wheel --out-dir dist
+          python3 scripts/export_public.py --archives-only --companion-only --version "$VERSION" --out-dir dist
+          (cd dist && sha256sum Huck-Companion-*.zip huck_companion-*.whl > SHA256SUMS)
+          ls -lh dist/
+          cat dist/SHA256SUMS
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION="${TAG#companion-v}"
+          gh release create "$TAG" \
+            dist/Huck-Companion-*.zip \
+            dist/huck_companion-*.whl \
+            dist/SHA256SUMS \
+            --title "Huck Companion ${VERSION}" \
+            --latest=false \
+            --notes "### Install Huck Companion ${VERSION}
+
+          - **Via \`uv\` or \`pipx\` (recommended):** \`uv tool install git+https://github.com/richardcb/huck.git\` then run \`huck-setup\`.
+          - **Windows zip:** download \`Huck-Companion-${VERSION}.zip\`, unzip to a permanent folder (e.g. \`C:\\Tools\\Huck\`), and double-click \`install.bat\` (requires Python 3.11+)."
