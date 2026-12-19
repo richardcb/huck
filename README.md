@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/curseforge/media/hero-overview.png" width="840" alt="Huck Advice tab in the Un'Goro Primordial biome theme showing real WoW Forever item icons, effort-adjusted Sell on AH verdicts, route comparison, and Verified badges">
+  <img src="docs/curseforge/media/hero-ungoro.png" width="840" alt="Huck Advice tab in the Un'Goro Primordial biome theme showing real WoW Forever item icons, effort-adjusted Sell on AH verdicts, route comparison, and Verified badges">
 </p>
 
 <table>
@@ -27,7 +27,7 @@
       <br><sub><b>Unified Home.</b> XP ETA, savings goal, continuous Net Worth &amp; Gold chart, Value Breakdown, and professions at a glance.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/curseforge/media/ledger.png" width="416" alt="Huck Ledger tab showing session income, spend, net cash flow, and reconciliation status">
+      <img src="docs/curseforge/media/ledger-ingame.png" width="416" alt="Huck Ledger tab showing session income, spend, net cash flow, and reconciliation status">
       <br><sub><b>Reconciled gold ledger.</b> Session and retained income/spend totals checked honestly against your observed cash change.</sub>
     </td>
   </tr>

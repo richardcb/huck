@@ -27,7 +27,7 @@ class PublicExportTests(unittest.TestCase):
             self.assertTrue((dest / "LICENSE").is_file())
             self.assertTrue((dest / "README.md").is_file())
             self.assertTrue((dest / "docs" / "curseforge" / "description.md").is_file())
-            self.assertTrue((dest / "docs" / "curseforge" / "media" / "hero-overview.png").is_file())
+            self.assertTrue((dest / "docs" / "curseforge" / "media" / "hero-ungoro.png").is_file())
 
             for forbidden in ("docs/prd", "docs/background", "AGENTS.md", ".cursor", "ForeverProbe", ".audit"):
                 self.assertFalse((dest / forbidden).exists(), f"{forbidden} should not be exported")

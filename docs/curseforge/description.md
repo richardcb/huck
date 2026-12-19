@@ -1,4 +1,4 @@
-![Huck Advice tab in the Un'Goro Primordial theme](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/hero-overview.png)
+![Huck Advice tab in the Un'Goro Primordial theme](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/hero-ungoro.png)
 
 # Your heads-up dashboard and AI coach for World of Warcraft: Forever.
 
@@ -22,7 +22,7 @@ Hovering any bag or bank item also shows a compact tooltip verdict with the winn
 
 Track session and retained income, spending, and net cash flow across loot, quests, vendors, repairs, training, flight paths, and the Auction House. Huck checks its ledger totals against your actual observed cash change and tells you plainly when a session is **Reconciled** versus partial or unattributed.
 
-![Huck Ledger tab showing session income, spend, net cash flow, and reconciliation status](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/ledger.png)
+![Huck Ledger tab showing session income, spend, net cash flow, and reconciliation status](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/ledger-ingame.png)
 
 ## Items, professions & 7 Warcraft biome themes
 
