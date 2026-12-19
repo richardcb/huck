@@ -1,4 +1,4 @@
-![Huck: Read-only heads-up dashboard and local AI coach for World of Warcraft: Forever](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/hero-overview.png)
+![Huck Advice tab in the Un'Goro Primordial theme](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/hero-overview.png)
 
 # Your heads-up dashboard and AI coach for World of Warcraft: Forever.
 
@@ -10,11 +10,11 @@
 
 See where your character stands without digging through five windows: XP progress and session ETA, rested XP, a configurable savings goal (like your Mount Fund), a continuous Net Worth & Gold chart (`Session`, `7d`, `All`), Value Breakdown (`Cash`, `Bags`, `Bank`, `Gear`), profession caps, Do Next actions, and your Recent Ledger.
 
+![Huck Unified Home showing XP progress, Mount Fund, Net Worth & Gold chart, Value Breakdown, and Professions](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/overview.png)
+
 ## Effort-adjusted Advice (never auto-sells)
 
 Huck compares **Auction House**, **Disenchant**, and **Vendor** routes by estimated net copper per minute of player effort — factoring in AH cuts, deposit quotes, disenchant yields, and profession skill-up value — and keeps confirmed upgrades, quest items, and your personal Keep/Reserve lists protected.
-
-![Huck Advice tab comparing Disenchant, Auction House, and Vendor routes with effort-adjusted copper-per-minute verdicts](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/advice.png)
 
 Hovering any bag or bank item also shows a compact tooltip verdict with the winning action and runner-up percentage. Huck is strictly **read-only**: it advises and never sells, posts, buys, or disenchants on your behalf.
 
@@ -24,13 +24,13 @@ Track session and retained income, spending, and net cash flow across loot, ques
 
 ![Huck Ledger tab showing session income, spend, net cash flow, and reconciliation status](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/ledger.png)
 
-## 7 Warcraft biome themes & Live HUD
+## Items, professions & 7 Warcraft biome themes
 
-Choose between **WoW-Native Bronze** and six illustrated Warcraft zone themes — **Elwynn Woodland**, **Northrend Frost**, **Stranglethorn Canopy**, **Un'Goro Primordial**, **Blackrock Forge**, and **Ashenvale Moonlit** — with toggleable ambient motion, `80%`–`120%` UI scaling, and a compact **Huck Live** HUD that stays readable while your bags and quest log stay closed.
+Inspect your top bag and bank stacks by AH value (with unpriced and 7d+ stale prices called out honestly), track profession recipes, reputations, and quest progress, and switch between **WoW-Native Bronze** and six illustrated Warcraft zone themes — **Elwynn Woodland**, **Northrend Frost**, **Stranglethorn Canopy**, **Un'Goro Primordial**, **Blackrock Forge**, and **Ashenvale Moonlit** — with toggleable ambient motion, `80%`–`120%` UI scaling, and a compact **Huck Live** HUD.
 
-![Huck dashboard in the Blackrock Forge theme](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/themes-blackrock.png)
+![Huck Items tab with AH valuation and price coverage](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/items.png)
 
-![Huck Live compact HUD](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/live-hud.png)
+![Huck Character tab showing professions, reputations, and quest progress](https://raw.githubusercontent.com/richardcb/huck/main/docs/curseforge/media/character.png)
 
 ## Connect your own AI coach (optional)
 

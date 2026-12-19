@@ -17,28 +17,28 @@
 </p>
 
 <p align="center">
-  <img src="docs/curseforge/media/hero-overview.png" width="840" alt="Huck Unified Home showing XP progress, Mount Fund goal, continuous Net Worth and Gold chart, Value Breakdown, Professions, and Recent Ledger in the Elwynn Woodland theme">
+  <img src="docs/curseforge/media/hero-overview.png" width="840" alt="Huck Advice tab in the Un'Goro Primordial biome theme showing real WoW Forever item icons, effort-adjusted Sell on AH verdicts, route comparison, and Verified badges">
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/curseforge/media/advice.png" width="416" alt="Huck Advice tab comparing Disenchant, Auction House, and Vendor routes with effort-adjusted copper-per-minute verdicts and confidence badges">
-      <br><sub><b>Effort-adjusted Advice.</b> Compares AH, Disenchant, and Vendor by net copper per minute — never auto-sells or posts.</sub>
+      <img src="docs/curseforge/media/overview.png" width="416" alt="Huck Unified Home showing XP progress, Mount Fund goal, continuous Net Worth and Gold chart, Value Breakdown, Professions, and Recent Ledger">
+      <br><sub><b>Unified Home.</b> XP ETA, savings goal, continuous Net Worth &amp; Gold chart, Value Breakdown, and professions at a glance.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/curseforge/media/ledger.png" width="416" alt="Huck Ledger tab showing session and retained income, spend, net cash flow, and reconciliation status">
+      <img src="docs/curseforge/media/ledger.png" width="416" alt="Huck Ledger tab showing session income, spend, net cash flow, and reconciliation status">
       <br><sub><b>Reconciled gold ledger.</b> Session and retained income/spend totals checked honestly against your observed cash change.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/curseforge/media/themes-blackrock.png" width="416" alt="Huck dashboard styled in the Blackrock Forge biome theme">
-      <br><sub><b>7 Warcraft biome themes.</b> Native Bronze plus Elwynn, Northrend, Stranglethorn, Un'Goro, Blackrock, and Ashenvale.</sub>
+      <img src="docs/curseforge/media/items.png" width="416" alt="Huck Items tab listing top owned stacks by AH value alongside unpriced and stale price coverage">
+      <br><sub><b>Honest item valuation.</b> Top bag and bank stacks by AH value, with unpriced and stale (7d+) quotes called out clearly.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/curseforge/media/live-hud.png" width="320" alt="Huck Live compact HUD showing live XP, rested XP, gold, zone, coordinates, quest readiness, and bag space">
-      <br><sub><b>Huck Live HUD.</b> Glanceable XP, gold, zone, quest readiness, and bag space while your bags and quest log stay closed.</sub>
+      <img src="docs/curseforge/media/character.png" width="416" alt="Huck Character tab showing professions, recipe scan age, reputations, and quest progress">
+      <br><sub><b>Professions &amp; progress.</b> Learned recipes, standing bands, and quest progress without touching Blizzard windows.</sub>
     </td>
   </tr>
 </table>
