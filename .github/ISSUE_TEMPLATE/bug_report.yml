@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a bug in the Huck add-on or Huck Companion
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Please do **not** attach your `Huck.lua` SavedVariables file, GitHub tokens, or full screenshots showing your Battle.net account name, chat, guild, or friends list. Crop screenshots to the Huck window (or use `/huck shots demo`).
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - In-game add-on (Huck)
+        - Companion watcher / tray app
+        - MCP server / agent setup (huck-mcp / huck-setup)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Huck version
+      placeholder: e.g. 1.1.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to see instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Huck (/huck show)
+        2. Click ...
+        3. See ...
+
+  - type: input
+    id: addons
+    attributes:
+      label: Optional companion add-ons installed
+      placeholder: e.g. Auctionator, ItemTree, Journalator (or none)

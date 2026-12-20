@@ -16,8 +16,10 @@ PUBLIC_ROOT_FILES: tuple[str, ...] = (
     ".gitignore",
     ".luacheckrc",
     ".pkgmeta",
+    "CONTRIBUTING.md",
     "LICENSE",
     "README.md",
+    "SECURITY.md",
     "companion.bat",
     "install.bat",
     "pyproject.toml",
@@ -25,6 +27,7 @@ PUBLIC_ROOT_FILES: tuple[str, ...] = (
 )
 
 PUBLIC_DIRS: tuple[str, ...] = (
+    ".github/ISSUE_TEMPLATE",
     ".github/workflows",
     "Huck",
     "coach",
